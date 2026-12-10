@@ -3,107 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VeraPhase · AI-native eSource for Phase 1</title>
-<meta name="description" content="VeraPhase is AI-native eSource for Phase 1 clinical trials. Coming 2027.">
-<meta property="og:title" content="VeraPhase · AI-native eSource for Phase 1">
-<meta property="og:description" content="The next era of Phase 1 is here. Coming 2027.">
+<title>VeraPhase · Agentic eSource for Phase 1</title>
+<meta name="description" content="VeraPhase is agentic eSource for Phase 1. AI agents serve your staff. Your people make every decision and sign every record.">
+<meta property="og:title" content="VeraPhase · Agentic eSource for Phase 1">
+<meta property="og:description" content="AI agents serve your staff. Your people make every decision and sign every record.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://veraphase.com/">
 <meta name="theme-color" content="#0d7d79">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1a1a2e;--muted:#3d4456;--faint:#5b6272;--teal:#0d7d79;--teal-text:#0b6b68;--line:#e3ebea;--bg:#fbfcfc;--card:#ffffff;--deep:#0f2b2e;--deep-text:#c3d6d4;--mint:#5eead4}
+body{margin:0}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;min-height:100vh;display:flex;flex-direction:column}
-a{color:var(--teal-text)}a:hover{color:#084f4d}
-.wrap{max-width:1100px;width:100%;margin:0 auto;padding-left:24px;padding-right:24px}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand img{width:38px;height:38px}
-.word{font-family:Sora,sans-serif;font-size:22px;font-weight:600;letter-spacing:.3px}
-.word span{color:var(--teal)}
-.badge{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--teal-text);border:1px solid #b9d3d1;border-radius:999px;padding:7px 14px;background:var(--card)}
-main{flex:1 0 auto;display:flex;flex-direction:column;gap:64px;padding-top:88px;padding-bottom:72px}
-.eyebrow{margin:0;font-size:14px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal-text)}
-.hero{display:flex;flex-direction:column;gap:24px;max-width:820px}
-h1{margin:0;font-family:Sora,sans-serif;font-size:clamp(40px,7vw,64px);line-height:1.08;font-weight:600;letter-spacing:-1.2px}
-.lede{margin:0;font-size:clamp(18px,2.2vw,20px);color:var(--muted);max-width:680px}
-.next{display:flex;flex-direction:column;gap:24px}
-h2{margin:0;font-family:Sora,sans-serif;font-weight:600}
-.next h2{font-size:clamp(26px,3.5vw,32px);letter-spacing:-.4px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{padding:26px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.card .n{margin:0;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--teal-text)}
-.card h3{margin:0;font-family:Sora,sans-serif;font-size:19px;font-weight:600}
-.card p{margin:0;color:var(--muted)}
-.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:32px;border-radius:14px;background:var(--deep);color:#e6f0ef}
-.cta div{display:flex;flex-direction:column;gap:6px;flex:1 1 380px;min-width:0}
-.cta h2{font-size:26px;color:#fff}
-.cta p{margin:0;font-size:16px;color:var(--deep-text)}
-.btn{display:inline-block;background:var(--mint);color:var(--deep);text-decoration:none;font-weight:600;padding:14px 24px;border-radius:8px}
-.btn:hover{background:#99f6e4;color:var(--deep)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;padding-top:26px;padding-bottom:26px;font-size:14px;color:var(--faint)}
-.spark{display:inline-flex;align-items:center;gap:6px;font-style:italic}
-@media (max-width:560px){main{padding-top:48px;gap:48px}.cta{padding:24px}}
+a{color:#0b6b68}a:hover{color:#084f4d}
 </style>
+
 </head>
 <body>
-<header class="wrap">
-  <div class="brand">
-    <img src="logo.svg" alt="" width="38" height="38">
-    <span class="word"><span>Vera</span>Phase</span>
-  </div>
-  <span class="badge">Coming 2027</span>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <p class="eyebrow">Phase 1 eSource</p>
-    <h1>AI-native eSource for Phase 1.</h1>
-    <p class="lede">AI is part of the design, not a bolt-on. VeraPhase captures data at the source, gets it reviewed as it lands, and keeps every step on the record.</p>
-  </section>
-
-  <section class="next">
-    <h2>The next era of Phase 1 is here. Now.</h2>
-    <div class="cards">
-      <div class="card">
-        <p class="n">01</p>
-        <h3>AI already on the team</h3>
-        <p>It drafts, flags and follows up under its own role and audit trail. People decide and sign.</p>
-      </div>
-      <div class="card">
-        <p class="n">02</p>
-        <h3>Works with the AI you use today</h3>
-        <p>Use the built-in assistant, which runs in your own cloud, or connect the one your team already uses.</p>
-      </div>
-      <div class="card">
-        <p class="n">03</p>
-        <h3>Your pace, your controls</h3>
-        <p>Flexible controls let you go all in, start small, or turn AI off area by area and study by study. Designed for Part 11 from day one.</p>
-      </div>
+<div style="min-height: 100vh; background: #ffffff; color: #1a1a2e; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+  <header style="max-width: 1200px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <svg width="40" height="40" viewBox="0 0 60 60" aria-hidden="true"><circle cx="21" cy="30" r="19" fill="none" stroke="#0d7d79" stroke-width="2" opacity="0.55"></circle><circle cx="39" cy="30" r="19" fill="none" stroke="#0ea5a0" stroke-width="2" opacity="0.5"></circle><circle cx="30" cy="30" r="3" fill="#0d7d79"></circle></svg>
+      <span style="font-family: Sora, sans-serif; font-size: 22px; font-weight: 600; letter-spacing: 0.3px"><span style="color: #0d7d79">Vera</span>Phase</span>
     </div>
-  </section>
+    <a href="mailto:contact@veraphase.com" style="font-weight: 600; font-size: 15px; text-decoration: none; padding: 10px 18px; border-radius: 8px; background: #0f2b2e; color: #ffffff">Get in touch</a>
+  </header>
 
-  <section class="cta" id="contact">
-    <div>
-      <h2>Demos open in 2027.</h2>
-      <p>Run a Phase 1 unit? We would like to hear from you.</p>
+  <main style="max-width: 1200px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 56px 32px 96px; display: flex; flex-direction: column; gap: 96px; flex: 1">
+    <section style="display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center">
+      <svg width="440" height="280" viewBox="0 0 440 280" role="img" aria-label="The VeraPhase mark as two overlapping circles, one labelled people and one labelled agents, meeting at a bright point" style="max-width: 100%; height: auto">
+        <circle cx="220" cy="140" r="134" fill="none" stroke="#0d7d79" stroke-opacity="0.1"></circle>
+        <circle cx="170" cy="140" r="104" fill="#0d7d79" fill-opacity="0.04" stroke="#0d7d79" stroke-width="2" stroke-opacity="0.5"></circle>
+        <circle cx="270" cy="140" r="104" fill="#0ea5a0" fill-opacity="0.04" stroke="#0ea5a0" stroke-width="2" stroke-opacity="0.5"></circle>
+        <circle cx="220" cy="140" r="24" fill="#0ea5a0" fill-opacity="0.12"></circle>
+        <circle cx="220" cy="140" r="7" fill="#0d7d79"></circle>
+        <text x="110" y="145" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" fill="#0b6b68">people</text>
+        <text x="330" y="145" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" fill="#0b6b68">agents</text>
+      </svg>
+      <h1 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: clamp(44px, 6.4vw, 84px); line-height: 1.04; letter-spacing: -2px">Agentic eSource<br>for Phase 1.</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.55; color: #3d4456; max-width: 660px">AI agents serve your staff. Your people make every decision and sign every record.</p>
+    </section>
+
+    <section style="max-width: 820px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; border-top: 1px solid #e3ebea">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 32px 0; border-bottom: 1px solid #e3ebea">
+        <p style="margin: 0; flex: 0 0 200px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0b6b68; padding-top: 6px">01 · Agents with limits</p>
+        <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 24px; font-weight: 600">Your staff stay in charge.</h2><p style="margin: 0; font-size: 17px; color: #3d4456; line-height: 1.6">Each agent has a defined role, limits on what it can do, and its own audit trail. Decisions and signatures belong to your people.</p></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 32px 0; border-bottom: 1px solid #e3ebea">
+        <p style="margin: 0; flex: 0 0 200px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0b6b68; padding-top: 6px">02 · Your choice of AI</p>
+        <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 24px; font-weight: 600">Use our AI, or bring your own.</h2><p style="margin: 0; font-size: 17px; color: #3d4456; line-height: 1.6">VeraPhase has AI built in. You can also connect the assistant you already use, like Claude or ChatGPT, and it works within the same permissions.</p></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 32px 0; border-bottom: 1px solid #e3ebea">
+        <p style="margin: 0; flex: 0 0 200px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0b6b68; padding-top: 6px">03 · On or off</p>
+        <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 24px; font-weight: 600">As much AI as you want, or none at all.</h2><p style="margin: 0; font-size: 17px; color: #3d4456; line-height: 1.6">VeraPhase lets you use AI at your own comfort level: all in, restricted to certain features and users, or not at all.</p></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 32px 0; border-bottom: 1px solid #e3ebea">
+        <p style="margin: 0; flex: 0 0 200px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0b6b68; padding-top: 6px">04 · Open</p>
+        <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 24px; font-weight: 600">Work from what others have shared.</h2><p style="margin: 0; font-size: 17px; color: #3d4456; line-height: 1.6">Don't start from scratch. Use what the VeraPhase community has already built and tailor it to your unit. Your data stays in open CDISC standards, so you can always take it with you.</p></div>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center">
+      <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 32px; font-weight: 600">We're building this with people who work in Phase 1.</h2>
+      <p style="margin: 0; font-size: 18px; color: #3d4456">If you want to help shape it, we'd like to hear from you.</p>
+      <a href="mailto:contact@veraphase.com?subject=VeraPhase" style="margin-top: 8px; background: #0f2b2e; color: #ffffff; text-decoration: none; font-weight: 600; padding: 15px 28px; border-radius: 8px">contact@veraphase.com</a>
+    </section>
+  </main>
+
+  <footer style="border-top: 1px solid #e3ebea">
+    <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 10px 32px; justify-content: space-between; font-size: 14px; color: #5b6272">
+      <span>VeraPhase. eSource for Phase 1, designed for 21 CFR Part 11.</span>
+      <span>© 2026 VeraPhase</span>
     </div>
-    <a class="btn" href="mailto:contact@veraphase.com?subject=VeraPhase">Get in touch</a>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span class="spark"><svg aria-hidden="true" width="12" height="16" viewBox="0 0 12 16"><path d="M7.5 0 L0.5 9 H5.5 L4.5 16 L11.5 6.5 H6.5 Z" fill="#0d7d79"/></svg>A new spark for Phase 1.</span>
-    <span>© 2026 VeraPhase</span>
-  </div>
-</footer>
+  </footer>
+</div>
 </body>
 </html>
